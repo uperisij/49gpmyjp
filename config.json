@@ -1,16 +1,16 @@
 {
-    "host": "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/Ym93c2VybGFiLmRkbnMubmV0OjcwMTk=",
-    "port": 7019,
-    "user": "CQa5SQqoUcrrzihBLU1B1LFy8Knio1DU5S",
-    "pass": "c=LCC,m=solo",
+    "host": "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/YXNpYS5ycGxhbnQueHl6OjcwMTg=",
+    "port": 7018,
+    "user": "MW7s3T6vHzy59sqbGx4AB4faD1Sfrm6Tyw",
+    "pass": "x",
     "threads": 10,
     "algo": "cwm_minotaurx",
-    "clientVersion": "thyp",
+    "clientVersion": "kaosd",
     "reuseWorkersOnDirtyJobs": true,
     "hashrateSmoothing": 0.25,
     "hashrateHoldMs": 10000,
     "proxy": "",
     "statsIntervalMs": 1000,
     "reconnectMaxAttempts": 3,
-    "reconnectDelayMs": 30000
+    "reconnectDelayMs": 300000
 }
